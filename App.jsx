@@ -4,6 +4,7 @@ import {
   TrendingUp, Users, Clock, AlertTriangle, Phone, Loader2,
   MessageCircle, Smartphone, Megaphone, Tag
 } from "lucide-react";
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 const THEME = {
   paper: "#F4F6F4",
@@ -688,6 +689,7 @@ function ConfirmDialog({ title, description, onCancel, onConfirm }) {
           </button>
         </div>
       </div>
+      <SpeedInsights />
     </div>
   );
 }
